@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIXORA Studio | Digital Design</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#090b12;color:white;
+ font-family:Arial,sans-serif;
+ line-height:1.6;
+}
+header{
+ padding:22px 8%;display:flex;
+ justify-content:space-between;align-items:center;
+ border-bottom:1px solid #252838;
+ position:sticky;top:0;background:#090b12;
+ z-index:10;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#8b7bff}
+nav a{color:#bbb;text-decoration:none;margin-left:20px}
+nav a:hover{color:#8b7bff}
+.hero{
+ min-height:570px;padding:110px 8%;
+ display:flex;flex-direction:column;
+ justify-content:center;
+ background:radial-gradient(ellipse at 75% 40%,#28205b 0%,transparent 55%);
+}
+.tag{color:#9c8cff;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(48px,8vw,90px);line-height:1.05;margin:20px 0}
+h1 span{color:#9c8cff}
+.hero p{color:#aaa;max-width:530px;font-size:18px}
+.btn{
+ display:inline-block;margin-top:30px;
+ padding:14px 25px;border-radius:9px;
+ background:#8874ff;color:white;
+ text-decoration:none;font-weight:bold;
+}
+.btn:hover{background:#a093ff}
+section{padding:80px 8%}
+.heading{text-align:center;margin-bottom:45px}
+.heading h2{font-size:36px}
+.heading p{color:#999;margin-top:8px}
+.grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+.card{
+ background:#141724;border:1px solid #292d40;
+ border-radius:14px;overflow:hidden;
+ transition:.2s;
+}
+.card:hover{transform:translateY(-5px);border-color:#8874ff}
+.art{
+ height:170px;display:grid;place-items:center;
+ font-size:30px;font-weight:900;
+ background:linear-gradient(135deg,#242052,#171b32,#34305c);
+ color:#b6aaff;
+}
+.card-content{padding:22px}
+.card p{color:#999;font-size:14px;margin-top:7px}
+.price{font-size:28px;font-weight:bold;margin-top:12px}
+.services{background:#10131e}
+.price small{font-size:13px;color:#999}
+.contact{
+ text-align:center;
+ background:radial-gradient(ellipse at center,#28205b,#090b12 70%);
+}
+.contact p{color:#aaa;margin-top:12px}
+footer{
+ padding:30px 8%;text-align:center;
+ border-top:1px solid #252838;color:#777;
+}
+@media(max-width:750px){
+ .grid{grid-template-columns:1fr}
+ nav a{margin-left:8px;font-size:12px}
+ header{padding:18px 5%}
+ .hero{padding:90px 7%}
+ section{padding:65px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">PIXORA<span>.</span></div>
+ <nav>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#prices">Preise</a>
+  <a href="#contact">Kontakt</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <div class="tag">DIGITAL CREATIVE STUDIO</div>
+ <h1>YOUR VISION.<br><span>OUR DESIGN.</span></h1>
+ <p>
+  Wir verwandeln kreative Ideen in starke Designs.
+  Gaming-Grafiken, Creator-Branding und digitale
+  Designs für deinen Auftritt.
+ </p>
+ <a href="#portfolio" class="btn">Portfolio entdecken →</a>
+</div>
+
+<section id="services" class="services">
+ <div class="heading">
+  <h2>Unsere Services</h2>
+  <p>Alles für deinen perfekten digitalen Auftritt.</p>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="art">THUMBNAILS</div>
+   <div class="card-content"><h3>YouTube Designs</h3>
+   <p>Auffällige Thumbnails für deinen Kanal.</p></div></div>
+  <div class="card"><div class="art">GAMING</div>
+   <div class="card-content"><h3>Gaming Branding</h3>
+   <p>Logos, Banner und ein eigener Look.</p></div></div>
+  <div class="card"><div class="art">COMMUNITY</div>
+   <div class="card-content"><h3>Discord Designs</h3>
+   <p>Banner und Grafiken für Communities.</p></div></div>
+  <div class="card"><div class="art">STREAM</div>
+   <div class="card-content"><h3>Twitch Designs</h3>
+   <p>Grafiken für deinen Stream-Auftritt.</p></div></div>
+  <div class="card"><div class="art">SOCIAL</div>
+   <div class="card-content"><h3>Social Media</h3>
+   <p>Posts und Grafiken für deine Kanäle.</p></div></div>
+  <div class="card"><div class="art">CREATOR</div>
+   <div class="card-content"><h3>Creator Pakete</h3>
+   <p>Mehrere Designs passend zu deiner Marke.</p></div></div>
+ </div>
+</section>
+
+<section id="portfolio">
+ <div class="heading">
+  <h2>Unser Portfolio</h2>
+  <p>Einblicke in unsere Design-Welt.</p>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="art">MINECRAFT</div>
+   <div class="card-content"><h3>Minecraft Thumbnail</h3>
+   <p>Gaming-Konzeptdesign · Beispielarbeit</p></div></div>
+  <div class="card"><div class="art">ESPORTS</div>
+   <div class="card-content"><h3>Esports Logo</h3>
+   <p>Gaming-Branding · Beispielarbeit</p></div></div>
+  <div class="card"><div class="art">COMMUNITY</div>
+   <div class="card-content"><h3>Discord Banner</h3>
+   <p>Community-Design · Beispielarbeit</p></div></div>
+ </div>
+</section>
+
+<section id="prices" class="services">
+ <div class="heading">
+  <h2>Unsere Preise</h2>
+  <p>Klare Pakete für deinen Start.</p>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="card-content">
+   <h3>Starter</h3><div class="price">10 €</div>
+   <p>1 Thumbnail<br>1 Überarbeitung</p>
+  </div></div>
+  <div class="card"><div class="card-content">
+   <h3>Creator</h3><div class="price">25 €</div>
+   <p>2 Thumbnails<br>1 Banner<br>2 Überarbeitungen</p>
+  </div></div>
+  <div class="card"><div class="card-content">
+   <h3>Premium</h3><div class="price">40 €</div>
+   <p>3 Thumbnails<br>1 Banner<br>3 Social Posts</p>
+  </div></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="heading">
+  <h2>Ready to create?</h2>
+  <p>Du hast eine Idee? Lass uns darüber sprechen.</p>
+  <a class="btn" href="https://discord.com/" target="_blank">
+   Kontakt aufnehmen →
+  </a>
+ </div>
+ <p>Discord: DEIN_DISCORD_NAME</p>
+</section>
+
+<footer>
+ <div class="logo">PIXORA<span>.</span></div>
+ <p>Your Vision. Our Design.</p>
+ <p>© 2026 PIXORA Studio · Alle Rechte vorbehalten</p>
+ <p>Portfolio-Beispiele sind Konzeptarbeiten.</p>
+</footer>
+
+</body>
+</html>
